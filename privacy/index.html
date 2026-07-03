@@ -101,14 +101,25 @@
 
       <h2>Dati raccolti</h2>
       <ul>
-        <li><strong>Account</strong> (solo se accedi): email e nome dal login Google
-        (presi dall'idToken, nessun campo da compilare).</li>
+        <li><strong>Account</strong> (solo se accedi): email e nome dal login
+        Google o Apple (presi dall'idToken, nessun campo da compilare).</li>
         <li><strong>Anno di nascita</strong> (facoltativo, opt-in): solo l'anno —
         niente data completa — per statistiche aggregate.</li>
+        <li><strong>Contenuti che pubblichi</strong>: recensioni, segnalazioni,
+        annunci del Mercatino, candidature (incluso l'eventuale CV), messaggi in
+        chat, petizioni e sondaggi. Sono collegati al tuo account.</li>
+        <li><strong>Posizione</strong> (solo se la concedi): usata sul momento per
+        mostrarti sulla mappa e calcolare le indicazioni. Non tracciata in background.</li>
+        <li><strong>Foto</strong> (solo se le alleghi): le immagini che scegli per
+        annunci e novità.</li>
+        <li><strong>Voce</strong> (solo se usi la dettatura): l'audio del microfono,
+        per trascrivere le richieste all'assistente Omni.</li>
         <li><strong>Analitica d'uso</strong> (solo se consentita): eventi pseudonimi
         (schede viste, contatti aperti, ricerche) legati a un <strong>identificatore
         casuale di installazione</strong> (<code>sessione_id</code>, UUID),
         <strong>mai</strong> IMEI/Android-ID/IDFA né IP grezzo.</li>
+        <li><strong>Notifiche push</strong> (se le attivi): un identificatore del
+        dispositivo per recapitarti gli avvisi.</li>
       </ul>
 
       <h2>Base giuridica (GDPR + Legge sammarinese 171/2018)</h2>
@@ -125,6 +136,21 @@
       vendiamo mai dati personali grezzi</strong>: eventuali report commerciali sono
       solo <strong>aggregati e anonimi</strong> (k-anonymity).</p>
 
+      <h2>Con chi condividiamo i dati (fornitori)</h2>
+      <p>Non vendiamo dati personali. Per far funzionare l'app ci appoggiamo a
+      fornitori che trattano i dati per nostro conto (responsabili del trattamento):</p>
+      <ul>
+        <li><strong>Supabase</strong> — database e archiviazione (account, contenuti, file).</li>
+        <li><strong>Google</strong> e <strong>Apple</strong> — accesso "Accedi con Google/Apple".</li>
+        <li><strong>OneSignal</strong> — invio delle notifiche push (identificatore del dispositivo).</li>
+        <li><strong>Sentry</strong> — diagnostica di errori/crash in forma anonima (solo se acconsenti).</li>
+        <li><strong>OpenRouter</strong> — elaborazione delle richieste all'assistente Omni (solo ciò che invii all'assistente).</li>
+        <li><strong>Zernio</strong> — solo per i titolari di Attività che usano la pubblicazione sui social (multiposting).</li>
+      </ul>
+      <p>Alcuni fornitori possono trattare i dati <strong>fuori da San Marino e
+      dall'UE</strong> (es. negli USA); in tal caso ci basiamo sulle garanzie
+      adeguate previste dalla normativa.</p>
+
       <h2>Conservazione</h2>
       <p>Eventi grezzi conservati per un periodo limitato (indicativamente
       <strong>14 mesi</strong>), poi restano solo aggregati anonimi.</p>
@@ -133,6 +159,10 @@
       <p>Accesso, rettifica, cancellazione, <strong>revoca del consenso</strong>
       (ferma il tracciamento e pianifica la cancellazione), opposizione. I consensi
       si gestiscono da <em>Impostazioni › Privacy e dati</em>.</p>
+      <p><strong>Cancellare l'account:</strong> dall'app in <em>Profilo › Elimina
+      account</em> rimuovi in modo definitivo account e dati personali. In
+      alternativa puoi richiederlo scrivendo a
+      <a href="mailto:omnism.support@pm.me">omnism.support@pm.me</a>.</p>
 
       <h2>Consensi: come funzionano nell'app</h2>
       <p>Al primo avvio un banner chiede le scelte (analitica / marketing, separati).
