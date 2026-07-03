@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Informativa sulla privacy — Omni</title>
+  <meta name="description" content="Informativa sulla privacy dell'app Omni — l'app unica per San Marino.">
+  <meta name="robots" content="index, follow">
+  <style>
+    :root {
+      --brand: #0E6CB0;
+      --brand-scuro: #0A4E8A;
+      --testo: #1C1B1F;
+      --tenue: #5B5B66;
+      --bordo: #E3E6EA;
+      --sfondo: #F7F9FC;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--testo);
+      background: var(--sfondo);
+      line-height: 1.65;
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--brand-scuro), var(--brand));
+      color: #fff;
+      padding: 48px 24px 40px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; }
+    .hero .wrap { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .logo {
+      width: 44px; height: 44px; border-radius: 12px;
+      background: rgba(255,255,255,.18);
+      display: grid; place-items: center; font-size: 22px;
+    }
+    .hero h1 { margin: 0; font-size: 1.7rem; font-weight: 800; letter-spacing: -.4px; }
+    .hero p { margin: 4px 0 0; opacity: .9; font-size: .95rem; width: 100%; }
+    main {
+      max-width: 760px; margin: -20px auto 0; padding: 0 24px 64px;
+    }
+    .card {
+      background: #fff; border: 1px solid var(--bordo); border-radius: 16px;
+      padding: 28px 28px 8px; box-shadow: 0 6px 24px rgba(14,108,176,.06);
+    }
+    h2 {
+      font-size: 1.15rem; margin: 28px 0 8px; color: var(--brand-scuro);
+      font-weight: 700;
+    }
+    h2:first-of-type { margin-top: 4px; }
+    p, li { color: var(--testo); }
+    .tenue { color: var(--tenue); }
+    ul { padding-left: 20px; }
+    li { margin: 6px 0; }
+    .meta {
+      font-size: .85rem; color: var(--tenue); margin: 0 0 4px;
+    }
+    .nota {
+      background: #FFF8E8; border: 1px solid #F2E2B0; border-radius: 12px;
+      padding: 12px 16px; font-size: .9rem; margin: 16px 0;
+    }
+    code { background: #EEF2F7; padding: 1px 6px; border-radius: 6px; font-size: .9em; }
+    footer {
+      text-align: center; padding: 24px; color: var(--tenue); font-size: .85rem;
+    }
+    a { color: var(--brand); }
+    @media (prefers-color-scheme: dark) {
+      :root { --testo:#E6E1E5; --tenue:#A8A8B3; --bordo:#2A2A30; --sfondo:#121316; }
+      body { background: var(--sfondo); }
+      .card { background:#1A1B1F; }
+      .nota { background:#2A2410; border-color:#473d18; }
+      code { background:#26272B; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="logo">🏛️</div>
+      <h1>Informativa sulla privacy</h1>
+      <p>Omni — l'app unica per San Marino</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+      <p class="meta">Ultimo aggiornamento: 26 giugno 2026</p>
+
+      <h2>In breve</h2>
+      <p>Omni è gratuita e si consulta senza account. Raccogliamo il minimo
+      indispensabile. L'analitica d'uso e il marketing partono <strong>solo col tuo
+      consenso esplicito</strong> e li puoi revocare quando vuoi da
+      <em>Impostazioni › Privacy e dati</em>.</p>
+
+      <h2>Chi tratta i dati</h2>
+      <p>Il titolare del trattamento è Giacomo Gualandi. Per contatti e
+      richieste sui tuoi dati puoi scrivere a
+      <a href="mailto:omnism.support@pm.me">omnism.support@pm.me</a>.</p>
+
+      <h2>Dati raccolti</h2>
+      <ul>
+        <li><strong>Account</strong> (solo se accedi): email e nome dal login Google
+        (presi dall'idToken, nessun campo da compilare).</li>
+        <li><strong>Anno di nascita</strong> (facoltativo, opt-in): solo l'anno —
+        niente data completa — per statistiche aggregate.</li>
+        <li><strong>Analitica d'uso</strong> (solo se consentita): eventi pseudonimi
+        (schede viste, contatti aperti, ricerche) legati a un <strong>identificatore
+        casuale di installazione</strong> (<code>sessione_id</code>, UUID),
+        <strong>mai</strong> IMEI/Android-ID/IDFA né IP grezzo.</li>
+      </ul>
+
+      <h2>Base giuridica (GDPR + Legge sammarinese 171/2018)</h2>
+      <ul>
+        <li><strong>Account</strong>: esecuzione del servizio (Art. 6.1.b).</li>
+        <li><strong>Analitica e marketing</strong>: <strong>consenso</strong> esplicito
+        e granulare (Art. 6.1.a), separato per finalità. Revocabile in ogni momento.</li>
+        <li><strong>Minimo tecnico</strong> (sicurezza, anti-crash): legittimo interesse.</li>
+      </ul>
+
+      <h2>Come usiamo i dati</h2>
+      <p>Per far funzionare e migliorare l'app e per misurare <strong>in forma
+      aggregata</strong> cosa è utile agli utenti e alle Attività. <strong>Non
+      vendiamo mai dati personali grezzi</strong>: eventuali report commerciali sono
+      solo <strong>aggregati e anonimi</strong> (k-anonymity).</p>
+
+      <h2>Conservazione</h2>
+      <p>Eventi grezzi conservati per un periodo limitato (indicativamente
+      <strong>14 mesi</strong>), poi restano solo aggregati anonimi.</p>
+
+      <h2>I tuoi diritti</h2>
+      <p>Accesso, rettifica, cancellazione, <strong>revoca del consenso</strong>
+      (ferma il tracciamento e pianifica la cancellazione), opposizione. I consensi
+      si gestiscono da <em>Impostazioni › Privacy e dati</em>.</p>
+
+      <h2>Consensi: come funzionano nell'app</h2>
+      <p>Al primo avvio un banner chiede le scelte (analitica / marketing, separati).
+      Finché non c'è consenso all'analitica <strong>nessun evento</strong> viene
+      inviato. Ogni scelta è registrata per dimostrabilità.</p>
+
+    </div>
+    <footer>© 2026 Omni · San Marino</footer>
+  </main>
+</body>
+</html>
